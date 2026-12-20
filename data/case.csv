@@ -1,0 +1,5 @@
+url,method,expected_status
+/posts,get,200
+/posts/1,get,200
+/comments,get,200
+/users,get,200
