@@ -6,7 +6,7 @@ from client import requestmethod
 from config import JSONPLACEHOLDER
 
 def read_csv():
-    with open(r"C:\Users\35505\PycharmProjects\api-test-framework\data\case.csv") as csvfile:
+    with open("data/case.csv") as csvfile:
         reader = csv.reader(csvfile)
         return list(reader)[1:]
 
